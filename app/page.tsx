@@ -19,7 +19,7 @@ export default function Home() {
           <Skills />
           <Projects />
           {/*<Experience />*/}
-          {/*<Contact />*/}
+          <Contact />
         </main>
         <Footer />
       </div>
